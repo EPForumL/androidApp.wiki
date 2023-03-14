@@ -18,7 +18,7 @@ EPForumL is a mobile application that allows users to easily browse, read, creat
 
 ### Installation
 
-Clone the repository to your local machine using git clone https://github.com/your-username/your-repo-name.git.
+Clone the repository to your local machine using git clone https://github.com/EPForumL/androidApp.git.
 Open the project in Android Studio.
 Build the project and run it on an emulator or a physical device.
 
