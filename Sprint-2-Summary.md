@@ -4,6 +4,8 @@
 
 ### Yann
 
+I think the tasks weren't distributed well enough during this sprint as Romain had clearly done more, Luna had some tasks that were already done by other people and also, I thought I had less tasks than the others. We should also make sure that no one pushes private files on the branches for the next sprints (local.properties file for example).
+
 ### Anouk
 
 I had some huge trouble getting started with the CI. It has blocked the team for 5 full days since most of the tasks relied on my work. Also I believe that we poorly distributed the tasks for this sprint. It was very uneven between team members. 
