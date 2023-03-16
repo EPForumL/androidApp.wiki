@@ -12,6 +12,8 @@ I had some huge trouble getting started with the CI. It has blocked the team for
 
 ### Romain
 
+For this first real sprint I think I took too much work, but I tried to complete it as well as possible. Despite this workload I have a great feeling with the team, I think that we have a great communication with each other, we have done two stand up meeting and communicate regularly by text.
+
 ### Caroline
 
 ### Luna
