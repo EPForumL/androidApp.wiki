@@ -6,6 +6,8 @@
 
 ### Anouk
 
+I had some huge trouble getting started with the CI. It has blocked the team for 5 full days since most of the tasks relied on my work. Also I believe that we poorly distributed the tasks for this sprint. It was very uneven between team members. 
+
 ### Romain
 
 ### Caroline
