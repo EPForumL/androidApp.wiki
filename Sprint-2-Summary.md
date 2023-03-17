@@ -15,6 +15,7 @@ I had some huge trouble getting started with the CI. It has blocked the team for
 For this first real sprint I think I took too much work, but I tried to complete it as well as possible. Despite this workload I have a great feeling with the team, I think that we have a great communication with each other, we have done two stand up meeting and communicate regularly by text.
 
 ### Caroline
+I had to start my part very late because my work was depending on the work of the others. So finally I didn't have the time to test my part. I had huge problem to find how to switch fragment because we don't have any navigation graph for the moment. For the next time, we will have to manage the time left in a better way
 
 ### Luna
 
