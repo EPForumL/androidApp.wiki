@@ -4,6 +4,8 @@
 
 ### Yann
 
+For this sprint, I mainly implemented the account and guest fragments and I also had to change the authentication system. One can now access the app without signing-in and the account fragment shows different options depending on whether the user is connected or not; for example a guest user can only sign-in but a user that is connected can choose a profile picture, sign-out or delete its account. I spent a large part of the sprint debugging and adapting the code which prevented me to add more features to the user profile and start the map and localization part of the app.
+
 ### Anouk
 
 During this sprint, I implemented the display of already stored questions on the main page. Also when clicking on a question, it now leads to a new page containing the question details as well as displaying all stored answers to that question. I intended on implementing the possibility to submit a new answer, but I ran out of time. Also I would have to talk about it with Romain, regarding the refresh of the DB.
