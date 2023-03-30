@@ -11,7 +11,7 @@ During this sprint, I implemented the display of already stored questions on the
 ### Romain
 
 In this sprint, I made the database asynchronous and added methods to it. I also made a few modification to the Courses fragment.
-I helped Caroline to manage futures list after one of our Stand up meeting. During this sprint my work load seemed more reasonable than in last sprint so I took extra time refactor my database code. However, I had some trouble with code climate, and I couldn't find a great solution that satisfied both the platform and myself.
+I helped Caroline to manage futures list after one of our Stand up meeting and I also helped Yann to modify some parts of the Database code. During this sprint my work load seemed more reasonable than in last sprint so I took extra time refactor my database code. However, I had some trouble with code climate, and I couldn't find a great solution that satisfied both the platform and myself.
 
 ### Caroline
 
