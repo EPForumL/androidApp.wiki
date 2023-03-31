@@ -16,6 +16,16 @@ In this sprint, I made the database asynchronous and added methods to it. I also
 I helped Caroline to manage futures list after one of our Stand up meeting and I also helped Yann to modify some parts of the Database code. During this sprint my work load seemed more reasonable than in last sprint so I took extra time refactor my database code. However, I had some trouble with code climate, and I couldn't find a great solution that satisfied both the platform and myself.
 
 ### Caroline
+I decided to not sort the questions by course because it was too complicated to use an adapter in an other adapter
+
+When you are not connected and you go to my_question a message saying you are not connected is displayed
+
+When you are connected there are two options:
+-You never posted a question: In this case a "You haven't post yet" message is diplayed on my_question fragment
+- You have already posted question: In this case your questions are posted
+
+
+Tests for NewQuestionFragment and MyQuestion have been added
 
 ### Luna
 
