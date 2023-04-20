@@ -14,7 +14,7 @@ In hindsight, I should have taken less tasks. Next time, I will be able to work 
 
 ### Romain
 
-
+On this sprint, I had to implement notifications. I managed to do everything related to the database and local notifications easily, but when tried to send notification to other users using Firebase Cloud Messaging I had a lot of problem. I think this is probably due to some permission issues but I wasn't able to make it work, and I lost a lot of time trying to fix it.
 
 ### Caroline
 
