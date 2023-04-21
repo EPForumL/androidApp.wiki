@@ -21,7 +21,7 @@ I planned to work again with Firebase Cloud Messaging during next sprint in orde
 
 ### Caroline
 
-
+During this sprint I managed to sort user's questions by courses. So now, when you post a new question you can see it in myQuestion in the related course. It took me time because I add to use an adapter in an other adapter and this was kinda challenging to understand how it works. I also add tests for this to increase the test coverage. I also add toasts in the new question fragment so you are told that you are not connected if you try to submit a question without bing connected. I also tell you when you're question text is blank or there is no title. I also add test for this new question fragment in order to increase the coverage. 
 
 ### Luna
 
