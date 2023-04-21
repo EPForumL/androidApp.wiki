@@ -10,7 +10,9 @@ In hindsight, I should have taken less tasks. Next time, I will be able to work 
 
 ### Anouk
 
+Since I had a lot of mTidterms on the week before the break, I took a break from SDP. I started working on it during the break so as not to be too late. I struggled implementing my part and as a matter of fact I did not finish. I am plan on continuing next sprint. 
 
+However I wanted to merge this part before the last meeting, which I failed to do. When merging, many tests from new features just fail. My own tests seem to be failing as well, so for now I am just stuck.
 
 ### Romain
 
