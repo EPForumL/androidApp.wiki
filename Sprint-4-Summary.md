@@ -23,7 +23,6 @@ I planned to work again with Firebase Cloud Messaging during next sprint in orde
 
 ### Luna
 
-
-
+I implemented the whole chat system in this sprint. Took time but finally was working. Some details will be fixed for next sprint. However, I still have a hard time estimating my work, and this took more time than expected. It was hard to deal with the synchronization of the chat system.
 ## Scrum Master Review
 Overall, we haven't finished to implement everything we had planned for this sprint but we are already well engaged in the remaining tasks and it shouldn't be too long to complete them. We'll probably need to further improve our time estimates for the future sprints. Otherwise, we have almost completed all the main features of our app and the product backlog is now empty so we'll be slowly focusing on fixing the bugs and improve what we already have for the remaining sprints.
