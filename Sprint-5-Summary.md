@@ -14,6 +14,8 @@ I feel like I had too many tasks during this sprint. This was probably because I
 
 ### Luna
 
+During this sprint I struggled a lot with one of my tasks which I thought would be a quick fix, It forced me to reconsider my whole planning and in consequence I did not manage to keep up with it. However, it was a pretty important part of the app and I am quite proud. I am a little frustrated with not having been able to do all my tasks and with the overall coverage of this sprints improvements but it is part of the expereince and will do better next time.
+
 
 ## Scrum Master Review
 
