@@ -12,13 +12,13 @@ I also tried to help Caroline merge her part. It took a while.
 
 ### Romain
 
-I feel like I had too many tasks during this sprint. This was probably because I struggled a lot with my first task, especially with tests, which shouldn't have taken so much time (#126). Additionally, although I managed to send notifications to devices, I need to rework the database and login so that notifications can be sent to the user on any device which is not the case for now. I have planned to address this in the next sprint.
+I feel like I had too many tasks during this sprint. This was probably because I struggled a lot with my first task, especially with tests, which shouldn't have taken so much time (#126). Additionally, I managed to send notifications to devices, but I need to rework some database and login methods so that notifications can be sent to the user and not the device. I have planned to address this in the next sprint. Finally I also spend some extra time with Yann to fix some bugs that we found during this sprint.
 
 ### Caroline
 
 ### Luna
 
-During this sprint I struggled a lot with one of my tasks which I thought would be a quick fix, It forced me to reconsider my whole planning and in consequence I did not manage to keep up with it. However, it was a pretty important part of the app and I am quite proud. I am a little frustrated with not having been able to do all my tasks and with the overall coverage of this sprints improvements but it is part of the expereince and will do better next time.
+During this sprint I struggled a lot with one of my tasks which I thought would be a quick fix, It forced me to reconsider my whole planning and in consequence I did not manage to keep up with it. However, it was a pretty important part of the app and I am quite proud. I am a little frustrated with not having been able to do all my tasks and with the overall coverage of this sprints improvements but it is part of the experience and will do better next time.
 
 
 ## Scrum Master Review
