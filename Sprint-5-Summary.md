@@ -6,7 +6,7 @@
 
 ### Anouk
 
-I spent a lot of time trying to fix tests from QuestionDetails that would not pass anymore. It did not seem to have any link with what I had implemented. Rather it appeared that the login was not working properly. I have not found any fix, although I have found a workaround using IdlingResources. This took me an awful lot of time. As a result I was not able to complete my third task. I did not think I would spend so much time on this one. I feel a little frustrated though.
+I spent a lot of time trying to fix tests from QuestionDetails that would not pass anymore. It did not seem to have any link with what I had implemented. Rather it appeared that the login was not working properly. I have not found any fix, although I have found a workaround using IdlingResources. This took me an awful lot of time. As a result I was not able to complete my third task. I did not think I would spend so much time on this one. I feel a little frustrated though, knowing that I could not implemented most of my tests because I could not find a way of turning on airplane mode during a test.
 
 ### Romain
 
