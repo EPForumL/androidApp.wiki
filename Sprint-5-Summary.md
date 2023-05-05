@@ -17,6 +17,7 @@ I also tried to help Caroline merge her part. It took a while.
 I feel like I had too many tasks during this sprint. This was probably because I struggled a lot with my first task, especially with tests, which shouldn't have taken so much time (#126). Additionally, I managed to send notifications to devices, but I need to rework some database and login methods so that notifications can be sent to the user and not the device. I have planned to address this in the next sprint. Finally I also spent some extra time with Yann to fix some bugs that we found during this sprint.
 
 ### Caroline
+During the sprint I had a lot of stuggle to merge my code to the main because there was a lot of conflicts, Anouk helped me to solve the conflicts. Next time I will actualise my code code more often so I won't have to deal with so many conflitcs the day before the srpint. However, I manage to sort the questions by course in the home fragment and it's really much more structured like that. I didn't have the time to work on the fact that a user is anonymous. I will do this next sprint
 
 ### Luna
 
