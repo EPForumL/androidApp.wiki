@@ -25,7 +25,6 @@ During this sprint I struggled a lot with one of my tasks which I thought would 
 
 ## Scrum Master Review
 
-For this sprint...
-Eventually, ...
-Under this deadline, ...
-Really,
+For this sprint, we all spent a lot of time fixing bugs, and we managed to achieve better resilience of our app. We successfully added the cache, notifications, and map functionalities. The design has also been improved. Every tasks we planned to do were correctly done but not merged yet.
+
+In the next sprints, we will not try to add new functionalities. Instead, we will focus on making the app more user-friendly. To achieve this, we will work on fixing small issues and perhaps work more on the design. Another goal is to add more tests! As we struggled with tests during this sprint our coverage decreased. Therefore, we plan to spend more time writing better tests to improve our coverage.
