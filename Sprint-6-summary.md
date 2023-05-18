@@ -11,6 +11,7 @@ For this sprint we originally split the Latex development work between Romain an
 ### Romain
 
 At the beginning of this sprint, I had planned to collaborate with Yann on the LaTeX part. We researched a LaTeX library together, divided the work, and started working on it. However, at some point, Yann found another way to code the LaTeX part that was significantly easier and better. That's why, we decided to adopt this new approach and had to delete my initial PR, as it became useless, as all the other tasks I had planned. That's why I began working on adding the video feature to our app.
+
 I also encountered another issue while testing the videos. Since we are using a free version of Firebase, the uploading bandwidth is limited, and I reached the maximum limit. This situation caused a delay as I had to wait until the next day to have access to new free bandwidth. To address this, I reduced the quality of the videos to conserve bandwidth.
 
 ### Caroline
