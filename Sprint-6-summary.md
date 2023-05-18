@@ -4,6 +4,8 @@
 
 ### Yann
 
+For this sprint we originally split the Latex development work between Romain and I but after some time we realised that what we had done could be done in a cleaner way and that we didn't have enough tasks for the sprint. We then both decided that Romain would make the Video feature and I would do the Latex feature. In the end we both had enough tasks and managed to complete them. Otherwise, we still have problems with the tests randomly failing on the CI which takes us a large amount of time to fix.
+
 ### Anouk
 
 ### Romain
