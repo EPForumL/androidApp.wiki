@@ -22,6 +22,8 @@ The main task of this sprint for me was to do the voice record, which we did wit
 
 ### Luna
 
+In this sprint, we worked together with Caroline to implement the voice message feature. I think we worked well together. We however could not manage to add tests because of the same issue we had with the camera, the sensors do not work!
+
 ## Scrum Master Review
 
 Overall a really good work has been done. We now have all the feature that we were asked to do: voice record, videos, latex. We still need to improve the coverage because it is a bit below than 80%. Speaking of the coverage, we encounter a lot of issues with the tests that are not working for weird reasons and we would like to have more informations for this type of problem because it is taking us a lot of time when facing these failures.
