@@ -16,6 +16,12 @@ I also encountered another issue while testing the videos. Since we are using a 
 
 ### Caroline
 
+For this sprint, first of all, I fixed a problem regarding adding a question with an image. Then I also fixed the way the image was diplayed in question details because it was not practical at all. The image was initially in the title of the question so it was hiding the different answers of the question.
+The main task of this sprint for me was to do the voice record, which we did with Luna. My part was to be able to save the record on a file and be able to play it afterward. 
+ 
+
 ### Luna
 
 ## Scrum Master Review
+
+Overall a really good work has been done. We now have all the feature that we were asked to do: voice record, videos, latex. We still need to improve the coverage because it is a bit below than 80%. Speaking of the coverage, we encounter a lot of issues with the tests that are not working for weird reasons and we would like to have more informations for this type of problem because it is taking us a lot of time when facing these failures.
