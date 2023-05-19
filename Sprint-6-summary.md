@@ -8,7 +8,7 @@ For this sprint we originally split the Latex development work between Romain an
 
 ### Anouk
 
-Since I have been working full time for Balélec for about 10 days (+ 2 days to catch up on my semester project), I was unavailable during most of this sprint. I consequently had 13h of code to do in 2 days. Since my job was to modify old tests to make them pass the CI, I could not accelerate this process much. I had to wait for the CI feedback everytime (some tests passed locally but surprisingly not on the CI). In the end, I managed to do those 13h, but once again late merges invalidated some tests so parts of my work ended up being obsolete. On this occasion some other problems regarding the tests have arisen too, which I have not been able to find a fix to given the limited amount of time. I feel frustrated on several level.
+Since I have been working full time for Balélec for about 10 days (+ 2 days to catch up on my semester project), I was unavailable during most of this sprint. I consequently had 13h of code to do in 2 days. Since my job was to modify old tests to make them pass the CI, I could not accelerate this process much. I had to wait for the CI feedback everytime (some tests passed locally but surprisingly not on the CI). In the end, I managed to do those 13h, but once again late merges invalidated some tests so parts of my work ended up being obsolete. On this occasion some other problems regarding the tests have arisen too, which I have not been able to fix given the limited amount of time. I feel frustrated on several level.
 
 ### Romain
 
